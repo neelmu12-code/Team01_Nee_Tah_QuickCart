@@ -67,4 +67,4 @@ mvn test "-Dtest=AIExperimentKnownDefectsTest" "-Dquickcart.excludedGroups=none"
 
 This diagnostic command is expected to fail. The broader, pre-existing `-Pwithout-ai` profile excludes `AIOrderServiceTest` and the newly recorded experiment classes; it still retains `AITest`. It is a different control from `without-recorded-ai` and must not be substituted when interpreting the saved recorded-experiment comparison.
 
-The team will prepare the Evidence Sheet and recorded demonstration separately.
+The Evidence Sheet and recorded demonstration have been submitted separately from this repository.

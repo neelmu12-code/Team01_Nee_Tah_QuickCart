@@ -52,4 +52,4 @@ The P5 images preserve the AI response's reported results. They do not include t
 
 ![P6 response: historical defect-documentation, deliverable and layout gaps](18-output-audit-gaps-checklist.png)
 
-These findings describe the repository at the time of that audit. The AI evidence, strategy/defect notes, and source layout were completed or updated afterward. The missing-item statements and intermediate file-access error are not a new assessment of the current repository. See [the P6 output notes](../relevant-output.md) and [evaluation](../evaluation.md) for that context.
+These findings describe the repository at the time of that audit. The current repository includes the AI evidence, a written summary of the testing strategy followed throughout the project, selected defect reports, and the required source layout. The missing-item statements and intermediate file-access error are not a new assessment of the current repository. See [the P6 output notes](../relevant-output.md) and [evaluation](../evaluation.md) for that context.

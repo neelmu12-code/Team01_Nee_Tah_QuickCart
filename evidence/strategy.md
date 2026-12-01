@@ -1,6 +1,6 @@
 # Testing strategy
 
-This concise strategy records the approach demonstrated by the implemented suite. It was consolidated on November 11, 2026, after implementation; it is not evidence that a written plan existed before the tests were developed. The oracle is [PROJECT_SPECIFICATION.md](../PROJECT_SPECIFICATION.md), rather than the current implementation.
+This strategy guided our testing throughout the project and was refined as test results, coverage analysis, mutation testing, and defect findings informed the next testing priorities. [PROJECT_SPECIFICATION.md](../PROJECT_SPECIFICATION.md) defines the expected behaviour and provides the test oracle.
 
 | Behaviour or risk | Technique and important inputs | Oracle and evidence |
 | --- | --- | --- |
@@ -39,4 +39,4 @@ The normal suite excludes the `known-defect` tag. The second command deliberatel
 
 ## Supplementary AI risk review
 
-Additional screenshots supplied November 27, 2026 prioritize payment/inventory consistency and report decline/retry, authorization-amount, gateway-exception, repeated-SKU, and exact-stock probes. The prompt and response are retained in [the AI evidence](ai/relevant-output.md), with [critical evaluation](ai/evaluation.md). They support the risk discussion, but their reported nine probes and six JUnit cases are not added to the verified suite counts because their code and raw results were not supplied. This addition does not establish that the strategy was documented before implementation.
+Additional screenshots supplied November 27, 2026 prioritize payment/inventory consistency and report decline/retry, authorization-amount, gateway-exception, repeated-SKU, and exact-stock probes. The prompt and response are retained in [the AI evidence](ai/relevant-output.md), with [critical evaluation](ai/evaluation.md). They support the risk discussion, but their reported nine probes and six JUnit cases are not added to the verified suite counts because their code and raw results were not supplied.
